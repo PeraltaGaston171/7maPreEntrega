@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="scrypt/main.js"></script>
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+    <h1> Mi Simulador </h1>
+
+    <form id="form-producto">
+        <div class="input-group">
+            <label for="nombre">Nombre del producto a agregar:</label>
+            <input type="text" id="nombre" placeholder="Ej: Teclado mecánico" required>
+        </div>
+
+        <div class="input-group">
+            <label for="precio">Precio:</label>
+            <input type="number" id="precio" placeholder="Ej: 45000" min="0" required>
+        </div>
+
+        <button type="submit" id="btn-agregar">+ Agregar</button>
+    </form>
+    
+    <div id="feedback" class="feedback-msg"></div>
+    
+    <div class="filter-group">
+        <input type="text" id="filtro" placeholder="Buscar producto...">
+    </div>
+    
+    <ul id="lista-productos"></ul>
+    </main>
+</body>
+</html>

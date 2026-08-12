@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #1e1e1e;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+form, .filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: #fff;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+}
+
+.btn-eliminar:hover {
+    background-color: #bd2130;
+}
+
+/* Estilos de Feedback Visual */
+.feedback-msg {
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.feedback-msg.exito {
+    display: block;
+    background-color: #155724;
+    color: #d4edda;
+}
+
+.feedback-msg.eliminado {
+    display: block;
+    background-color: #721c24;
+    color: #f8d7da;
+}
